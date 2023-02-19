@@ -4,6 +4,52 @@ Welcome to the Nexus-Studios wiki!
 - The students involved (names and github accounts) and their responsibilities.
 - The index of sections.
 
+# Nexus Studios | Project II: Dragged Off Time
+
+_Nexus Studios logo_
+
+## Game Title
+
+_Dragged Off Time logo_
+
+## Game Description
+
+
+
+## Members
+
+_Team photo_
+
+_**(Role):** Víctor Gil_
+* **GitHub:** [Ludo-pixel](https://github.com/Ludo-pixel)
+
+_**(Role):** Francesc Teruel_
+* **GitHub:** [francesctr4](https://github.com/francesctr4)
+
+_**(Role):** Mario García_
+* **GitHub:** [mariogs5](https://github.com/mariogs5)
+
+_**(Role):** Joel Maldonado_
+* **GitHub:** [Neffyer](https://github.com/Neffyer)
+
+_**(Role):** Jan Liria_
+* **GitHub:** [J4N3T3](https://github.com/J4N3T3)
+
+_**(Role):** Dani Mariages_
+* **GitHub:** [DaniMariages](https://github.com/DaniMariages)
+
+_**(Role):** Toni Romanos_
+* **GitHub:** [Toto-RR](https://github.com/Toto-RR)
+
+_**(Role):** Joel Romero_
+* **GitHub:** [Joeltecke25](https://github.com/Joeltecke25)
+
+_**(Role):** Eric Luque_
+* **GitHub:** [ericlr1](https://github.com/ericlr1)
+
+_**(Role):** Marcel Sunyer_
+* **GitHub:** [MarcelSunyer](https://github.com/MarcelSunyer)
+
 ## Index
 
 * [1. Game Design Document (GDD)](https://github.com/francesctr4/Nexus-Studios/wiki/1.-Game-Design-Document-(GDD))

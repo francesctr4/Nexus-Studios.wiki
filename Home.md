@@ -20,34 +20,34 @@ _Dragged Off Time logo_
 
 _Team photo_
 
-_**(Role):** Víctor Gil_
+_**Design & QA:** Víctor Gil_
 * **GitHub:** [Ludo-pixel](https://github.com/Ludo-pixel)
 
-_**(Role):** Francesc Teruel_
+_**Code & UI:** Francesc Teruel_
 * **GitHub:** [francesctr4](https://github.com/francesctr4)
 
-_**(Role):** Mario García_
+_**QA & Code:** Mario García_
 * **GitHub:** [mariogs5](https://github.com/mariogs5)
 
-_**(Role):** Joel Maldonado_
+_**Art & UI:** Joel Maldonado_
 * **GitHub:** [Neffyer](https://github.com/Neffyer)
 
-_**(Role):** Jan Liria_
+_**Art & Audio:** Jan Liria_
 * **GitHub:** [J4N3T3](https://github.com/J4N3T3)
 
-_**(Role):** Dani Mariages_
+_**Art & UI:** Dani Mariages_
 * **GitHub:** [DaniMariages](https://github.com/DaniMariages)
 
-_**(Role):** Toni Romanos_
+_**Management & Art:** Toni Romanos_
 * **GitHub:** [Toto-RR](https://github.com/Toto-RR)
 
-_**(Role):** Joel Romero_
+_**Art & Design:** Joel Romero_
 * **GitHub:** [Joeltecke25](https://github.com/Joeltecke25)
 
-_**(Role):** Eric Luque_
+_**Code:** Eric Luque_
 * **GitHub:** [ericlr1](https://github.com/ericlr1)
 
-_**(Role):** Marcel Sunyer_
+_**Code & Art:** Marcel Sunyer_
 * **GitHub:** [MarcelSunyer](https://github.com/MarcelSunyer)
 
 ## Index

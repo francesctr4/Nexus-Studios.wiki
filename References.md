@@ -1,6 +1,6 @@
 (In Progress)
 
-# [TDD](https://dlorenzolaguno17.github.io/TDD/)
+## [TDD](https://dlorenzolaguno17.github.io/TDD/)
 
-# [Wiki](https://github.com/DevCrumbs/Warcraft-II/wiki)
+## [Wiki](https://github.com/DevCrumbs/Warcraft-II/wiki)
 

@@ -6,3 +6,4 @@
 
 ### [Branching Strategies](https://www.cloudbees.com/blog/branching-strategy)
 
+### [GitHub Markdown Tutorial](https://agea.github.io/tutorial.md/)

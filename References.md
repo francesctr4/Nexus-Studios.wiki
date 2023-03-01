@@ -4,3 +4,5 @@
 
 ### [Wiki](https://github.com/DevCrumbs/Warcraft-II/wiki)
 
+### [Branching Strategies](https://www.cloudbees.com/blog/branching-strategy)
+

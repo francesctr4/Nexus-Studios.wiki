@@ -10,7 +10,7 @@ _Dragged Off Time logo_
 
 ## Game Description
 
-**Dragged Off Time** is an **action RPG** with Roguelike variants, designed and developed by **Nexus Studios**.
+**Dragged Off Time** is an **action RPG** with Roguelike variants, designed and developed by **Nexus Studios** during the Project II subject of the Videogame Design and Development degree, taught at CITM UPC and supervised by [Pedro Omedas]().
 
 Its setting is based on a virtual world with 4 different types of scenarios within it (in total there would be 5 types of scenarios), which are: prehistoric, medieval-magical, futuristic and apocalyptic.
 

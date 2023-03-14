@@ -18,3 +18,10 @@ In this section you will find links to the different references and games that h
 ### [Branching Strategies](https://www.cloudbees.com/blog/branching-strategy)
 
 ### [GitHub Markdown Tutorial](https://agea.github.io/tutorial.md/)
+
+### [Distance Enemie]https://ladywarriorsunite.tumblr.com/post/178054603348/ive-started-making-pixel-art
+
+### [Melee Enemie]https://gamejolt.com/p/he-s-here-4x8jx8hc
+
+### [Tank Enemie]https://gasalt.artstation.com/projects/P03gy
+

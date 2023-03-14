@@ -1,9 +1,3 @@
-Welcome to the Nexus-Studios wiki!
-
-- Game title and a short description with a screenshot.
-- The students involved (names and github accounts) and their responsibilities.
-- The index of sections.
-
 # Nexus Studios | Project II: Dragged Off Time
 
 ![Nexus Studios Logo](https://user-images.githubusercontent.com/99948892/220203956-a8bcaa68-147d-48fe-8b63-a50de9f2c6d8.png)

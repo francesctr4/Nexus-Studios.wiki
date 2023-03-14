@@ -1,4 +1,6 @@
-(In Progress)
+In this section you will find links to the different references and games that have helped the development of the game.
+
+[The Binding Of Isaac: Rebirth](https://bindingofisaacrebirth.fandom.com/wiki/Binding_of_Isaac:_Rebirth_Wiki)
 
 ### [TDD](https://dlorenzolaguno17.github.io/TDD/)
 

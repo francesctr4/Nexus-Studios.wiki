@@ -6,6 +6,8 @@ _Nexus Studios logo (made by [Dani Mariages](https://github.com/DaniMariages))_
 
 ## Game Title
 
+![Dragged Off Time Logo](https://user-images.githubusercontent.com/99948892/234311257-1123e3a2-b408-449d-8962-afeb2381957b.png)
+
 _Dragged Off Time logo_
 
 ## Game Description

@@ -1,6 +1,6 @@
 In total we were four different groups doing Project II. You can check all the projects done this year (2023) below:
 
-[Nexus Studios - Dragged Off Time](https://github.com/francesctr4/Nexus-Studios) - _Our project_
+[Nexus Studios - Dragged Off Time](https://github.com/francesctr4/Nexus-Studios) | _Our project_
 
 [Electronic Farts - Timmy and the Corrupted Dreamland](https://github.com/PauM4/TimmyAndTheCorruptedDreamland)
 

@@ -20,6 +20,7 @@ Over the course of the journey of a university student named **Kleos**, players 
 
 ## Members
 
+![Team photo](https://github.com/francesctr4/Nexus-Studios/assets/99948892/720699c6-2dce-46ff-886a-14ae84fe22a1)
 _Team photo_
 
 ### TEAM LEAD
